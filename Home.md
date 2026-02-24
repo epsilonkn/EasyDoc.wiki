@@ -42,7 +42,7 @@ or
             *args, 
             **kwargs) -> None :
 
-Note : the tabs before the "def" are obviously accepted, but the module will assume a function with tabs before is a method of a class
+Note : the tabs before the "def" are obviously accepted, but the module will assume a function with tabs before is a method of a class.
 
 #### **docstrings :**
 
