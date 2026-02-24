@@ -143,7 +143,9 @@ explains a constant in the code. for now, all the constants are written at the b
     #/const DEFAULT defines the default values for the empty strings
     DEFAULT = "VOID"
 
-### Command Line :
+### Generate the documentation :
+
+#### In a terminal :
 
 Here is the only way implemented to generate a documentation in command line :
 
@@ -153,7 +155,7 @@ Note 1 : your terminal must be in the directory where you want to see the docume
 
 Note 2 : you can pass the path without double quotes, however it is better to keep them if your path got spaces in it.
 
-### in a python program
+#### in a python program :
 
 Disclaimer : Running the module in a program by calling directly the classes can be possible, but this might also opens a pandora box of bugs.
 
