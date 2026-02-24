@@ -118,9 +118,9 @@ List all the todo in the file
 list all the planned future versions
 
     Use :
-    #/planned : V2 rewrite the code for better scalability
-    #/planned : V2.1 patch the errors of the new code
-    #/planned : V2.2 ......
+    #/planned V2 : rewrite the code for better scalability
+    #/planned V2.1 : patch the errors of the new code
+    #/planned V2.2 : ......
 
 **#/file_intro :**
 \
