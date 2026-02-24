@@ -109,9 +109,9 @@ Last date of release of the file
 List all the todo in the file
 
     Use :
-    #/TODO : Find time to write the doc
-    #/TODO : Write the doc when dev is done
-    #/TODO : Write the doc of this file
+    #/TODO Find time to write the doc
+    #/TODO Write the doc when dev is done
+    #/TODO Write the doc of this file
 
 **#/planned :**
 \
