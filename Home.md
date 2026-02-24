@@ -6,6 +6,14 @@ This page is the wiki of the project. It contains the guide to use the package a
 
 ## Getting started :
 
+### Using pip :
+
+open a terminal and write :
+
+    pip install EasyDocPy
+
+### On github :
+
 Download the project's files from the last released version, and extract the files.
 \
 Open a terminal in the home directory of the package, and enter the following command :
